@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Reconhecedor de Tom Musical",
+  "description": "Um aplicativo da web que usa o microfone para ouvir música e identificar seu tom musical em tempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
